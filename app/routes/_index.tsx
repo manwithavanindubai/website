@@ -199,7 +199,7 @@ export const meta: MetaFunction = () => [
   {
     tagName: "link",
     rel: "canonical",
-    href: "https://manwithavanindubai.com/",
+    href: "https://www.manwithavanindubai.com/",
   },
   {
     property: "og:title",
