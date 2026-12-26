@@ -46,7 +46,7 @@ const services = [
     title: "Luggage Delivery Dubai",
     text: "Direct suitcase and travel-bag delivery between airports, hotels, homes, offices and storage locations.",
     href: "/luggage-delivery-dubai",
-    image: "/1000007422.jpg",
+    image: "/1000007422.webp",
   },
   {
     title: "Hotel Luggage Transfer Dubai",
@@ -76,7 +76,7 @@ const services = [
     title: "Private Jet Luggage Transfer",
     text: "Pre-arranged landside baggage transport for private aviation terminals, luxury hotels, villas and marinas.",
     href: "/private-jet-luggage-transfer-dubai",
-    image: "/1000007422.jpg",
+    image: "/1000007422.webp",
   },
 ];
 
@@ -374,7 +374,7 @@ export default function Index() {
             />
             <div className="grid gap-5 sm:grid-cols-2">
               <img
-                src="/1000007422.jpg"
+                src="/1000007422.webp"
                 alt="Enclosed van cargo space for luggage delivery"
                 className="h-56 w-full rounded-2xl object-cover shadow-lg"
               />
