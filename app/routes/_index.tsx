@@ -58,7 +58,7 @@ image: "/cargo-van-dubai.webp",
     title: "Same-Day Small Movers Dubai",
     text: "Same-day transport for studio items, selected apartment furniture, office equipment and light moving jobs, subject to availability.",
     href: "/small-moving-dubai",
-    image: "/1000007436.jpg",
+   image: "/same-day-small-movers-dubai.webp",
   },
   {
     title: "Boxes Delivery Dubai",
