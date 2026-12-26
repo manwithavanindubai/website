@@ -10,13 +10,13 @@ const services = [
     title: "Man with a Van Dubai",
     text: "Enclosed cargo van with driver for luggage, boxes, furniture, hotel transfers, business deliveries and light moving jobs.",
     href: "/man-with-a-van-in-dubai",
-    image: "/White Nissan Cargo Van in Dubai-1.webp",
+   image: "/man-with-a-van-dubai.webp",
   },
   {
   title: "Man With Van Near Me",
   text: "Man with van near me in Dubai for moving, boxes, furniture and direct pickup and delivery.",
   href: "/man-with-van-near-me",
-  image: "/White Nissan Cargo Van in Dubai-1.webp",
+image: "/cargo-van-dubai.webp",
 },
   {
   title: "Man With A Van Service",
@@ -40,7 +40,7 @@ const services = [
     title: "Airport Luggage Delivery Dubai",
     text: "Pre-arranged luggage delivery from DXB or DWC airport to hotels, homes, serviced apartments and residences.",
     href: "/airport-luggage-delivery-dubai",
-    image: "/White Nissan Cargo Van in Dubai-1.webp",
+  image: "/airport-luggage-delivery-dubai.webp",
   },
   {
     title: "Luggage Delivery Dubai",
