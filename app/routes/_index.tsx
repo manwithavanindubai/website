@@ -293,6 +293,7 @@ export default function Index() {
       <section className="relative overflow-hidden bg-slate-950 text-white">
         <img
           src="/hiace-delivery-van-dubai.jpg"
+          fetchPriority="high"
           alt="White enclosed cargo van for man with a van service in Dubai"
           className="absolute inset-0 h-full w-full object-cover opacity-45"
         />
