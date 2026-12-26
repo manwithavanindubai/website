@@ -9,7 +9,15 @@ import type { LinksFunction } from "@remix-run/cloudflare";
 
 import "./tailwind.css";
 
-export const links: LinksFunction = () => [];
+export const links: LinksFunction = () => [
+  {
+    rel: "preload",
+    href: "/InterVariable.woff2",
+    as: "font",
+    type: "font/woff2",
+    crossOrigin: "anonymous",
+  },
+];
 
 export function Layout({ children }: { children: React.ReactNode }) {
   return (
