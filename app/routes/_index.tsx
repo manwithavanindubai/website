@@ -10,37 +10,37 @@ const services = [
     title: "Man with a Van Dubai",
     text: "Enclosed cargo van with driver for luggage, boxes, furniture, hotel transfers, business deliveries and light moving jobs.",
     href: "/man-with-a-van-in-dubai",
-    image: "/hiace-delivery-van-dubai.jpg",
+    image: "/White Nissan Cargo Van in Dubai-1.webp",
   },
   {
   title: "Man With Van Near Me",
   text: "Man with van near me in Dubai for moving, boxes, furniture and direct pickup and delivery.",
   href: "/man-with-van-near-me",
-  image: "/hiace-delivery-van-dubai.jpg",
+  image: "/White Nissan Cargo Van in Dubai-1.webp",
 },
   {
   title: "Man With A Van Service",
   text: "Professional man with a van service in Dubai for moving, boxes, furniture and direct pickup and delivery.",
   href: "/man-with-a-van-service",
-  image: "/hiace-delivery-van-dubai.jpg",
+  image: "/White Nissan Cargo Van in Dubai-1.webp",
 },
   {
   title: "Delivery Van With Man",
   text: "Delivery van with man in Dubai for boxes, furniture, luggage and direct pickup and delivery.",
   href: "/delivery-van-with-man",
-  image: "/hiace-delivery-van-dubai.jpg",
+  image: "/White Nissan Cargo Van in Dubai-1.webp",
 },
   {
   title: "Hire Removal Van",
   text: "Hire removal van in Dubai with driver for small moving, boxes, furniture and direct pickup and delivery.",
   href: "/hire-removal-van",
-  image: "/hiace-delivery-van-dubai.jpg",
+  image: "/White Nissan Cargo Van in Dubai-1.webp",
 },
   {
     title: "Airport Luggage Delivery Dubai",
     text: "Pre-arranged luggage delivery from DXB or DWC airport to hotels, homes, serviced apartments and residences.",
     href: "/airport-luggage-delivery-dubai",
-    image: "/hiace-delivery-van-dubai.jpg",
+    image: "/White Nissan Cargo Van in Dubai-1.webp",
   },
   {
     title: "Luggage Delivery Dubai",
@@ -52,7 +52,7 @@ const services = [
     title: "Hotel Luggage Transfer Dubai",
     text: "Hotel-to-hotel, hotel-to-airport and airport-to-hotel luggage transfer with a direct enclosed van service.",
     href: "/hotel-luggage-transfer-dubai",
-    image: "/hiace-delivery-van-dubai.jpg",
+    image: "/White Nissan Cargo Van in Dubai-1.webp",
   },
   {
     title: "Same-Day Small Movers Dubai",
@@ -70,7 +70,7 @@ const services = [
     title: "IKEA Furniture Delivery Dubai",
     text: "IKEA and store collection, flat-pack furniture transport and selected assembly support by prior arrangement.",
     href: "/ikea-furniture-delivery-dubai",
-    image: "/hiace-delivery-van-dubai.jpg",
+    image: "/White Nissan Cargo Van in Dubai-1.webp",
   },
   {
     title: "Private Jet Luggage Transfer",
@@ -221,7 +221,7 @@ export const meta: MetaFunction = () => [
   },
   {
     property: "og:image",
-    content: "https://manwithavanindubai.com/hiace-delivery-van-dubai.jpg",
+    content: "https://manwithavanindubai.com/White Nissan Cargo Van in Dubai-1.webp",
   },
   {
     name: "twitter:card",
@@ -235,7 +235,7 @@ export default function Index() {
     "@type": "LocalBusiness",
     name: "Man with a Van Dubai",
     url: "https://manwithavanindubai.com/",
-    image: "https://manwithavanindubai.com/hiace-delivery-van-dubai.jpg",
+    image: "https://manwithavanindubai.com/White Nissan Cargo Van in Dubai-1.webp",
     telephone: "+971551972617",
     description:
       "Cargo van with driver for airport-to-hotel luggage delivery, same-day small movers, boxes, furniture and hotel transfers across Dubai.",
@@ -292,7 +292,7 @@ export default function Index() {
 
       <section className="relative overflow-hidden bg-slate-950 text-white">
         <img
-          src="/hiace-delivery-van-dubai.jpg"
+          src="/White Nissan Cargo Van in Dubai-1.webp"
           fetchPriority="high"
           alt="White enclosed cargo van for man with a van service in Dubai"
           className="absolute inset-0 h-full w-full object-cover opacity-45"
@@ -368,7 +368,7 @@ export default function Index() {
           </div>
           <div className="grid gap-5">
             <img
-              src="/hiace-delivery-van-dubai.jpg"
+              src="/White Nissan Cargo Van in Dubai-1.webp"
               alt="White cargo delivery van in Dubai"
               className="h-80 w-full rounded-3xl object-cover shadow-2xl"
             />
